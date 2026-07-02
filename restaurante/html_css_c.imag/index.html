@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Garrita | Restaurante</title>
+
+  <!-- Tipografías: una serif de carácter para títulos y una sans limpia para el texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== PASO 2: HEADER + MENÚ DE NAVEGACIÓN ===================== -->
+  <header class="encabezado">
+    <h1 class="logo">La Garrita</h1>
+    <nav class="menu-principal">
+      <ul>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== PASO 3: SECCIÓN NUESTRA HISTORIA ===================== -->
+  <section id="historia" class="seccion seccion-historia">
+    <h2>Nuestra Historia</h2>
+
+    <!-- Galería / slider: solo estructura, sin funcionalidad JS -->
+    <div class="slider">
+      <img src="imagenes/imagen1.jpg" alt="Interior con piedra vista del restaurante La Garrita">
+      <img src="imagenes/imagen2.jpg" alt="Plato de trinxat con embutido de la abuela">
+      <img src="imagenes/imagen3.jpg" alt="Cocina de leña original de 1999">
+    </div>
+
+    <!-- Botones decorativos, no tienen ninguna acción -->
+    <div class="controles-slider">
+      <button type="button" class="boton">Anterior</button>
+      <button type="button" class="boton">Siguiente</button>
+    </div>
+
+    <div class="texto-historia">
+      <p>La Garrita nació en 1999 en un pequeño pueblo de las montañas de Andorra, cuando nuestra abuela abrió las puertas de su cocina con apenas un puñado de mesas de madera y un fuego de leña que nunca se ha apagado desde entonces. Cocinaba con lo que le daba la tierra y con las recetas que había aprendido de su propia madre.</p>
+      <p>Con los años, su nieto tomó las riendas del restaurante. Desde el primer día se propuso una misión clara: conservar intacto el sabor de la abuela, ese que nadie sabe replicar, y al mismo tiempo abrir la cocina a nuevas ideas para que también llegara a un público más amplio, más allá del pueblo.</p>
+      <p>Así, poco a poco, La Garrita se ha ido modernizando: presentaciones más cuidadas, una carta que dialoga con lo contemporáneo y un espacio renovado, sin perder jamás la esencia de aquel primer fuego de leña encendido por la abuela en 1999.</p>
+    </div>
+  </section>
+
+  <!-- ===================== PASO 4: SECCIÓN MENÚ ===================== -->
+  <section id="menu" class="seccion seccion-menu">
+    <h2>Menú Interactivo</h2>
+    <div class="caja-menu">
+      <label for="tipoMenu">Selecciona un momento del día:</label>
+      <select id="tipoMenu" name="tipoMenu">
+        <option value="desayuno">Desayuno</option>
+        <option value="almuerzo">Almuerzo</option>
+        <option value="cena">Cena</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- ===================== PASO 5: SECCIÓN CONTACTO ===================== -->
+  <section id="contacto" class="seccion seccion-contacto">
+    <h2>Contacto</h2>
+    <div class="tarjeta-contacto">
+      <p><strong>Correo:</strong> <a href="mailto:contacto@lagarrita.com">contacto@lagarrita.com</a></p>
+      <p><strong>Teléfono:</strong> <a href="tel:+000000000000">+000000000000</a></p>
+      <p><strong>Dirección:</strong> Carrer Major 12, Ordino, Andorra</p>
+    </div>
+  </section>
+
+  <!-- ===================== PASO 6: FOOTER ===================== -->
+  <footer class="pie-pagina">
+    <p> 2026 Restaurante La Garrita. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
